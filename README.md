@@ -19,7 +19,7 @@
 
 ---
 
-##Hi.. I'm MOHANASANKAR..!👋🏼
+## Hi.. I'm MOHANASANKAR..!👋🏼
 
 **Electrical & Electronics Engineering student** building at the intersection of embedded systems, machine learning, and energy infrastructure.
 
@@ -147,6 +147,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%"/>
 
-* Built with ❤️ and lots of Effort..!*
+ Built with ❤️ and lots of Effort..!
 
 </div> 
