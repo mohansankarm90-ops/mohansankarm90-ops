@@ -99,7 +99,13 @@
 
 ## ⚡ LeetCode Stats
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/mohan_0x01?theme=tokyonight&font=JetBrains%20Mono&ext=heatmap)](https://leetcode.com)
+<div align="center">
+
+<a href="https://leetcode.com/u/mohan_0x01/"><img src="https://leetcard.jacoblin.cool/mohan_0x01?theme=tokyonight&font=JetBrains%20Mono&ext=heatmap" width="55%"/></a>
+
+</div>
+
+---
 
 ## 📈 Contribution Graph
 
