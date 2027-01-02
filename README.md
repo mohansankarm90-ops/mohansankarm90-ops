@@ -72,6 +72,12 @@
 
 ---
 
+## Badges
+![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
+
+=======
+>>>>>>> df8dc88 (Move Badges section above GitHub Trophies)
+
 ## ðŸ† GitHub Trophies
 
 <div align="center">
@@ -156,3 +162,4 @@
  Built with â¤ï¸ and lots of Effort..!
 
 </div> 
+<<<<<<< HEAD
