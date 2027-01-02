@@ -72,11 +72,9 @@
 
 ---
 
-![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
-
-
 ## Badges
-[![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)](hackerrank-orchestrate-february27-badge.gif)
+
+![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
 
 ## 🏆 GitHub Trophies
 
@@ -161,6 +159,4 @@
 
  Built with ❤️ and lots of Effort..!
 
-</div> 
-
-![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
+</div>
