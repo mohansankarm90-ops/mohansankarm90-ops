@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Mohanasankar%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=EEE%20%7C%20TinyML%20%7C%20Edge%20AI%20%7C%20Energy%20Systems&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=MohanaSankar%20M&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=EEE%20%7C%20TinyML%20%7C%20Edge%20AI%20%7C%20Energy%20Systems&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=B.E.+EEE+%40+SKCET+Coimbatore+%F0%9F%8E%93;TinyML+%2F+Edge+AI+Researcher+%F0%9F%A7%A0;Hybrid+EMS+%7C+MATLAB+%7C+Python+%F0%9F%94%8B;Polymath+in+Progress+%E2%9A%A1)](https://git.io/typing-svg)
 
