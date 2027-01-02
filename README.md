@@ -162,4 +162,7 @@
  Built with â¤ï¸ and lots of Effort..!
 
 </div> 
-<<<<<<< HEAD
+
+## Badges
+![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
+
