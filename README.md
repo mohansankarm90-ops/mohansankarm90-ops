@@ -19,28 +19,28 @@
 
 ---
 
-## Hi.. I'm MOHANASANKAR..!👋🏼
+## Hi.. I'm MOHANASANKAR..!ðŸ‘‹ðŸ¼
 
 **Electrical & Electronics Engineering student** building at the intersection of embedded systems, machine learning, and energy infrastructure.
 
-- 🎓 2nd Year B.E. EEE @ SKCET, Coimbatore
-- 🔬 Research: Hybrid PV–Wind–Battery–H₂ EMS optimization — 20 years NASA POWER data, 4 metaheuristic algorithms
-- 🎯 Long-term target: **TinyML / Edge AI @ NVIDIA / Qualcomm**.
-- 🧩 Polymath in progress — EEE + embedded + AI intersection
-- 📍 From Villupuram, Tamil Nadu, India.
+- ðŸŽ“ 2nd Year B.E. EEE @ SKCET, Coimbatore
+- ðŸ”¬ Research: Hybrid PVâ€“Windâ€“Batteryâ€“Hâ‚‚ EMS optimization â€” 20 years NASA POWER data, 4 metaheuristic algorithms
+- ðŸŽ¯ Long-term target: **TinyML / Edge AI @ NVIDIA / Qualcomm**.
+- ðŸ§© Polymath in progress â€” EEE + embedded + AI intersection
+- ðŸ“ From Villupuram, Tamil Nadu, India.
 
 ---
 
-## 🔬 Active Research
+## ðŸ”¬ Active Research
 
 | Project | Stack | Status |
 |---------|-------|--------|
-| [🔋 Hybrid EMS — PV/Wind/Battery/H₂](https://github.com/mohansankarm90-ops/hybrid-ems-coimbatore) | MATLAB · Python · XGBoost · NSGA-II | ✅ Paper 1 Complete |
-| ⚙️ NSGA-III + DRL Dispatch | pymoo · stable-baselines3 · gymnasium | 🔄 In Progress |
+| [ðŸ”‹ Hybrid EMS â€” PV/Wind/Battery/Hâ‚‚](https://github.com/mohansankarm90-ops/hybrid-ems-coimbatore) | MATLAB Â· Python Â· XGBoost Â· NSGA-II | âœ… Paper 1 Complete |
+| âš™ï¸ NSGA-III + DRL Dispatch | pymoo Â· stable-baselines3 Â· gymnasium | ðŸ”„ In Progress |
 
 ---
 
-## 🛠️ Tech Stack
+## ðŸ› ï¸ Tech Stack
 
 <div align="center">
 
@@ -72,7 +72,7 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## ðŸ† GitHub Trophies
 
 <div align="center">
 
@@ -82,7 +82,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## ðŸ“Š GitHub Stats
 
 <div align="center">
 
@@ -97,7 +97,7 @@
 
 ---
 
-## ⚡ LeetCode Stats
+## âš¡ LeetCode Stats
 
 <div align="center">
 
@@ -107,7 +107,7 @@
 
 ---
 
-## 📈 Contribution Graph
+## ðŸ“ˆ Contribution Graph
 
 <div align="center">
 
@@ -117,7 +117,7 @@
 
 ---
 
-## 🗂️ GitHub Metrics
+## ðŸ—‚ï¸ GitHub Metrics
 
 <div align="center">
 
@@ -127,7 +127,7 @@
 
 ---
 
-## 💡 Thought of the Day
+## ðŸ’¡ Thought of the Day
 
 <div align="center">
 
@@ -137,7 +137,7 @@
 
 ---
 
-## 🤝 Connect With Me
+## ðŸ¤ Connect With Me
 
 <div align="center">
 
@@ -153,10 +153,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%"/>
 
- Built with ❤️ and lots of Effort..!
+ Built with â¤ï¸ and lots of Effort..!
 
 </div> 
-
-## ?? Badges
-![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
-
