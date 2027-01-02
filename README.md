@@ -144,6 +144,5 @@
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,50:4b3f72,100:24243e&height=110&section=footer&text=Built%20with%20Love%20and%20Effort&fontSize=20&fontColor=ffffff&fontAlignY=72" width="100%" alt="Built with Love and Effort" />
-  <sub>Built with ❤️ and lots of Effort..!</sub>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:302b63,50:4b3f72,100:24243e&height=110&section=footer&text=Built%20with%20%E2%9D%A4%EF%B8%8F%20and%20Effort&fontSize=20&fontColor=ffffff&fontAlignY=72" width="100%" alt="Built with heart and Effort" />
 </div>
