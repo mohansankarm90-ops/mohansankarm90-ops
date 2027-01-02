@@ -76,16 +76,6 @@
 
 ![HackerRank Orchestrate February 2027](hackerrank-orchestrate-february27-badge.gif)
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=mohansankarm90-ops&theme=dracula&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
